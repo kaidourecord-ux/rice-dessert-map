@@ -4,7 +4,7 @@
      (앱을 열 때마다 최신 가게 목록이 자동 반영됩니다)
    - 그 밖의 정적 파일: 캐시 우선
    - 옵션을 바꿨을 때는 CACHE 이름의 버전을 올려 주세요. */
-const CACHE = "rice-map-v27";
+const CACHE = "rice-map-v28";
 const SHELL = [
   "./",
   "./index.html",

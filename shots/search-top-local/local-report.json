@@ -1,0 +1,349 @@
+{
+  "url": "http://127.0.0.1:8910/index.html",
+  "tag": "local",
+  "steps": {
+    "first_screen": {
+      "vh": 844,
+      "scrollY": 0,
+      "hero": {
+        "top": 12,
+        "bottom": 129,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 117,
+        "inView": true
+      },
+      "filters": {
+        "top": 182,
+        "bottom": 264,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 82,
+        "inView": true
+      },
+      "searchBox": {
+        "top": 272,
+        "bottom": 318,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 46,
+        "inView": true
+      },
+      "searchBar": {
+        "top": 272,
+        "bottom": 318,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 46,
+        "inView": true
+      },
+      "input": {
+        "top": 273,
+        "bottom": 317,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 44,
+        "inView": true
+      },
+      "mapHeader": {
+        "top": 331,
+        "bottom": 384,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 53,
+        "inView": true
+      },
+      "mapViewport": {
+        "top": 384,
+        "bottom": 857,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 473,
+        "inView": false
+      },
+      "searchBarBg": "rgb(255, 253, 249)",
+      "searchBarBorder": "rgb(231, 220, 201)",
+      "searchBarRadius": "16px",
+      "searchBarShadow": "rgba(43, 36, 29, 0.055) 0px 4px 16px 0px",
+      "statusHidden": true,
+      "statusText": "",
+      "filteredLabel": "77곳 표시 중",
+      "rows": 77,
+      "pins": 0,
+      "clusters": 10,
+      "inputValue": "",
+      "clearHidden": true
+    },
+    "typed_jeoroden": {
+      "vh": 844,
+      "scrollY": 0,
+      "hero": {
+        "top": 12,
+        "bottom": 129,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 117,
+        "inView": true
+      },
+      "filters": {
+        "top": 182,
+        "bottom": 264,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 82,
+        "inView": true
+      },
+      "searchBox": {
+        "top": 272,
+        "bottom": 342,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 71,
+        "inView": true
+      },
+      "searchBar": {
+        "top": 272,
+        "bottom": 318,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 46,
+        "inView": true
+      },
+      "input": {
+        "top": 273,
+        "bottom": 317,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 44,
+        "inView": true
+      },
+      "mapHeader": {
+        "top": 355,
+        "bottom": 408,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 53,
+        "inView": true
+      },
+      "mapViewport": {
+        "top": 408,
+        "bottom": 881,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 473,
+        "inView": false
+      },
+      "searchBarBg": "rgb(255, 253, 249)",
+      "searchBarBorder": "rgb(85, 104, 74)",
+      "searchBarRadius": "16px",
+      "searchBarShadow": "rgb(232, 239, 226) 0px 0px 0px 2px, rgba(43, 36, 29, 0.055) 0px 4px 16px 0px",
+      "statusHidden": false,
+      "statusText": "🔍 ‘제로덴’ 검색 결과 1곳 · 지도 핀과 목록에 표시했어요",
+      "filteredLabel": "검색 결과 1곳",
+      "rows": 1,
+      "pins": 1,
+      "clusters": 0,
+      "inputValue": "제로덴",
+      "clearHidden": false
+    },
+    "enter_fit": {
+      "zoom_before": "7",
+      "zoom_after": "15"
+    },
+    "cleared": {
+      "vh": 844,
+      "scrollY": 0,
+      "hero": {
+        "top": 12,
+        "bottom": 129,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 117,
+        "inView": true
+      },
+      "filters": {
+        "top": 182,
+        "bottom": 264,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 82,
+        "inView": true
+      },
+      "searchBox": {
+        "top": 272,
+        "bottom": 318,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 46,
+        "inView": true
+      },
+      "searchBar": {
+        "top": 272,
+        "bottom": 318,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 46,
+        "inView": true
+      },
+      "input": {
+        "top": 273,
+        "bottom": 317,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 44,
+        "inView": true
+      },
+      "mapHeader": {
+        "top": 331,
+        "bottom": 384,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 53,
+        "inView": true
+      },
+      "mapViewport": {
+        "top": 384,
+        "bottom": 857,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 473,
+        "inView": false
+      },
+      "searchBarBg": "rgb(255, 253, 249)",
+      "searchBarBorder": "rgb(85, 104, 74)",
+      "searchBarRadius": "16px",
+      "searchBarShadow": "rgb(232, 239, 226) 0px 0px 0px 2px, rgba(43, 36, 29, 0.055) 0px 4px 16px 0px",
+      "statusHidden": true,
+      "statusText": "",
+      "filteredLabel": "77곳 표시 중",
+      "rows": 77,
+      "pins": 1,
+      "clusters": 0,
+      "inputValue": "",
+      "clearHidden": true
+    },
+    "dark": {
+      "vh": 844,
+      "scrollY": 0,
+      "hero": {
+        "top": 12,
+        "bottom": 129,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 117,
+        "inView": true
+      },
+      "filters": {
+        "top": 182,
+        "bottom": 264,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 82,
+        "inView": true
+      },
+      "searchBox": {
+        "top": 272,
+        "bottom": 318,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 46,
+        "inView": true
+      },
+      "searchBar": {
+        "top": 272,
+        "bottom": 318,
+        "left": 14,
+        "right": 376,
+        "w": 362,
+        "h": 46,
+        "inView": true
+      },
+      "input": {
+        "top": 273,
+        "bottom": 317,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 44,
+        "inView": true
+      },
+      "mapHeader": {
+        "top": 331,
+        "bottom": 384,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 53,
+        "inView": true
+      },
+      "mapViewport": {
+        "top": 384,
+        "bottom": 857,
+        "left": 15,
+        "right": 375,
+        "w": 360,
+        "h": 473,
+        "inView": false
+      },
+      "searchBarBg": "rgb(34, 29, 24)",
+      "searchBarBorder": "rgb(58, 50, 42)",
+      "searchBarRadius": "16px",
+      "searchBarShadow": "rgba(0, 0, 0, 0.4) 0px 8px 24px 0px",
+      "statusHidden": true,
+      "statusText": "",
+      "filteredLabel": "77곳 표시 중",
+      "rows": 77,
+      "pins": 1,
+      "clusters": 0,
+      "inputValue": "",
+      "clearHidden": true
+    },
+    "dark_typed": {
+      "status": "🔍 ‘글루텐’ 검색 결과 6곳 · 지도 핀과 목록에 표시했어요",
+      "rows": 6
+    }
+  },
+  "checks": {
+    "search_above_map": true,
+    "search_after_filters": true,
+    "search_visible_no_scroll": true,
+    "map_header_visible_no_scroll": true,
+    "typed_filters_list": true,
+    "typed_status_shown": true,
+    "typed_pins_visible": true,
+    "typed_clear_shown": true,
+    "enter_fit_changed": true,
+    "clear_resets": true,
+    "dark_search_bar_styled": true,
+    "console_errors_zero": false
+  },
+  "console_errors": [
+    "Failed to load resource: the server responded with a status of 401 (Unauthorized)"
+  ],
+  "page_errors": [],
+  "all_ok": false
+}
