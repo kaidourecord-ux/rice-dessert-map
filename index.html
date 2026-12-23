@@ -259,27 +259,15 @@ a{color:var(--accent);transition:color var(--dur-hover) var(--ease-swap),backgro
   .thumb:hover{opacity:1;background:rgba(255,248,236,.1);color:#fff8ec}
   .thumb[aria-pressed="true"]:hover{opacity:1;background:#fff;color:#241b14;border-color:#fff;transform:translateY(-2px) scale(1.03)}
 }
-/* Warm Medium Walnut Cafe Table + Powder Grain Diffusion Bridge */
+/* Real Walnut Wood Tabletop + Powder Grain Diffusion Bridge */
 .page-sheet{position:relative;z-index:4;margin-top:0;padding-top:0;
   background-color:#744f32;
   background-image:
-    radial-gradient(ellipse 88% 58% at 50% 24%,rgba(255,222,176,.17),transparent 72%),
-    linear-gradient(90deg,rgba(32,16,6,.26) 0%,transparent 12%,transparent 88%,rgba(32,16,6,.28) 100%),
-    repeating-linear-gradient(to bottom,
-      rgba(255,224,186,.045) 0 2px,
-      transparent 2px 28px,
-      rgba(42,22,8,.07) 28px 34px,
-      transparent 34px 76px,
-      rgba(255,214,168,.03) 76px 79px,
-      transparent 79px 142px,
-      rgba(36,18,6,.085) 142px 148px,
-      transparent 148px 238px,
-      rgba(24,11,4,.32) 238px 240px),
-    linear-gradient(to bottom,#7d5637 0%,#6f4a2e 24%,#855d3c 48%,#69462b 72%,#7c5535 100%)}
-.page-sheet::before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;
-  opacity:.24;mix-blend-mode:multiply;
-  background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 360 360' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='w'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.014 0.24' numOctaves='4' seed='7' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23w)'/%3E%3C/svg%3E");
-  background-size:480px 360px}
+    linear-gradient(90deg,rgba(26,12,4,.20) 0%,transparent 12%,transparent 88%,rgba(26,12,4,.22) 100%),
+    url("./images/wood-table.webp");
+  background-size:100% 100%,100% auto;
+  background-position:center top,center top;
+  background-repeat:no-repeat,repeat-y}
 .powder-bridge{position:relative;z-index:2;width:100%;height:240px;margin-top:-1px;
   pointer-events:none;overflow:hidden}
 .powder-bridge canvas{display:block;width:100%;height:100%}
@@ -670,6 +658,13 @@ a{color:var(--accent);transition:color var(--dur-hover) var(--ease-swap),backgro
   background:rgba(252,247,238,.78);padding:2px 8px;border-radius:6px;margin:0;display:none}
 .map-attr a{color:#4e3d2b}
 @media (prefers-color-scheme:dark){
+  .page-sheet{background-image:
+    linear-gradient(rgba(18,10,4,.24),rgba(18,10,4,.24)),
+    linear-gradient(90deg,rgba(18,8,2,.28) 0%,transparent 12%,transparent 88%,rgba(18,8,2,.30) 100%),
+    url("./images/wood-table.webp");
+    background-size:100% 100%,100% 100%,100% auto;
+    background-position:center top,center top,center top;
+    background-repeat:no-repeat,no-repeat,repeat-y}
   .explore{background:transparent;border-bottom-color:rgba(243,233,220,.14)}
   .parchment-bg{filter:brightness(0.74) contrast(1.06) drop-shadow(0 -6px 16px rgba(0,0,0,.48))}
   .explore-head h2,.bi-label,.bi-more,.sec-eyebrow{
@@ -998,14 +993,16 @@ dialog::backdrop{background:rgba(20,13,8,.58);backdrop-filter:blur(6px);-webkit-
   .panel ul{grid-template-columns:1fr 1fr}
 }
 @media (max-width:1023px){
+  .page-sheet{background-size:100% 100%,max(780px,100%) auto}
   .explore{display:flex;flex-direction:column;min-height:0;overflow:visible;padding:0;
     background:transparent;border-bottom:0}
   .parchment-bg{display:none}
   .explore-ui{order:1;width:100%;padding:14px 16px 16px;pointer-events:auto}
-  .explore-head h2,.bi-label,.bi-more{color:#fff8ec;text-shadow:0 1px 6px rgba(24,12,4,.45)}
-  .sec-eyebrow{color:#ffdca8;text-shadow:0 1px 6px rgba(24,12,4,.45)}
+  .explore-head h2,.bi-label,.bi-more{color:#fff8ec;text-shadow:0 1px 8px rgba(24,12,4,.62)}
+  .sec-eyebrow{color:#ffdca8;text-shadow:0 1px 8px rgba(24,12,4,.62)}
   .badge-inline{border-left-color:rgba(255,248,236,.28)}
-  .bi-more{color:rgba(255,248,236,.92);text-decoration-color:rgba(255,248,236,.5)}
+  .explore-head .bi-more,.bi-more{color:rgba(255,248,236,.92);text-decoration-color:rgba(255,248,236,.5);text-shadow:0 1px 8px rgba(24,12,4,.62)}
+  .explore-head .bi-more:hover{color:#ffdca8;text-decoration-color:#ffdca8}
   .controls{background:rgba(252,246,234,.84);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
   .explore-grid{display:block;pointer-events:auto}
   .notebook-shell{width:auto;margin-left:8px;padding:5px 7px 7px 8px}
@@ -1029,6 +1026,7 @@ dialog::backdrop{background:rgba(20,13,8,.58);backdrop-filter:blur(6px);-webkit-
   .explore[data-view="map"] .explore-grid,.explore-grid[data-view="map"] .cards-wrap{display:none}
 }
 @media (prefers-color-scheme:dark) and (max-width:1023px){
+  .page-sheet{background-size:100% 100%,100% 100%,max(780px,100%) auto}
   .explore{background:transparent}
   .controls{background:rgba(36,29,23,.82)}
   .view-toggle{background:rgba(27,22,17,.8);border-color:rgba(243,233,220,.14)}
