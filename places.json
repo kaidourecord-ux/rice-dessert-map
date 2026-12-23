@@ -18,7 +18,8 @@
       "menu": "통단호박 쌀케이크, 쌀·귀리 구움과자",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=18172963692837104995"
+      "google": "https://maps.google.com/?cid=18172963692837104995",
+      "gfMemoTier": "intro"
     },
     {
       "id": "anotherssong",
@@ -35,7 +36,8 @@
       "menu": "쑥·흑임자 쌀케이크, 보틀케이크, 레몬 마들렌, 코코넛튀일",
       "naver": "https://naver.me/xaTUrxJ2",
       "kakao": "",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "intro"
     },
     {
       "id": "zeroden",
@@ -52,7 +54,8 @@
       "menu": "쑥 우유 크림 케이크, 유자 크림 치즈 케이크, 다크 초코바, 코코넛 미니 비스킷, 바닐라 카스테라",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=6680052110753765947"
+      "google": "https://maps.google.com/?cid=6680052110753765947",
+      "gfMemoTier": "intro"
     },
     {
       "id": "glunic",
@@ -69,7 +72,8 @@
       "menu": "딸기 생크림 쌀보틀케이크, 레몬 쌀마들렌, 두부 스콘",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=280341214804037929"
+      "google": "https://maps.google.com/?cid=280341214804037929",
+      "gfMemoTier": "check"
     },
     {
       "id": "comme131",
@@ -86,7 +90,8 @@
       "menu": "딸기·티라미수 쌀크레이프 케이크, 쌀 휘낭시에, 쌀 까눌레",
       "naver": "",
       "kakao": "http://place.map.kakao.com/698767689",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "partial"
     },
     {
       "id": "ssalblanc",
@@ -139,7 +144,8 @@
       "menu": "플레인·흑임자 쌀낭시에, 쌀 에그타르트, 미니 쌀바치케, 쌀 미트파이",
       "naver": "",
       "kakao": "http://place.map.kakao.com/504469621",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "intro"
     },
     {
       "id": "soonra",
@@ -156,7 +162,8 @@
       "menu": "8종 쌀낭시에, 쌀 바스크치즈케이크, 쌀 파운드케이크",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=14243241776673550563"
+      "google": "https://maps.google.com/?cid=14243241776673550563",
+      "gfMemoTier": "intro"
     },
     {
       "id": "losdias",
@@ -173,7 +180,8 @@
       "menu": "쌀 까눌레, 초코 테린느, 당근 쌀케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1774383267",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "check"
     },
     {
       "id": "mont",
@@ -190,7 +198,8 @@
       "menu": "딸기·고구마 쌀쁘띠케이크, 흑미 쌀크림라떼",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=4100767852360808301"
+      "google": "https://maps.google.com/?cid=4100767852360808301",
+      "gfMemoTier": "intro"
     },
     {
       "id": "gangnamjebun",
@@ -207,7 +216,8 @@
       "menu": "순쌀식빵, 인절미빵, 쌀소금빵, 순쌀케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/614794457",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "intro"
     },
     {
       "id": "podo",
@@ -224,7 +234,8 @@
       "menu": "쌀 사워도우, 쌀 소금빵, 쌀 깜빠뉴, 생크림 케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1860690530",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "partial"
     },
     {
       "id": "uroka",
@@ -241,7 +252,8 @@
       "menu": "아몬드 쇼콜라 쌀케이크, 큐브쌀빵(밤·고구마), 쌀식빵",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=1263641111521797620"
+      "google": "https://maps.google.com/?cid=1263641111521797620",
+      "gfMemoTier": "intro"
     },
     {
       "id": "pepper",
@@ -258,7 +270,8 @@
       "menu": "쌀 약과, 구움과자, 글루텐프리 케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1860330877",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "partial"
     },
     {
       "id": "monil2",
@@ -275,7 +288,8 @@
       "menu": "글루텐프리 쌀베이글, 쌀빵, 수제 디저트",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1224792938",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "intro"
     },
     {
       "id": "1994shop",
@@ -292,7 +306,8 @@
       "menu": "떠먹는 쌀 치즈케이크, 떠먹는 갸또 쇼콜라",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=8159695954409915141"
+      "google": "https://maps.google.com/?cid=8159695954409915141",
+      "gfMemoTier": "partial"
     },
     {
       "id": "daram",
@@ -309,7 +324,8 @@
       "menu": "도토리 구움과자, 흑임자 쌀케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/278417817",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "intro"
     },
     {
       "id": "yeonhodu",
@@ -326,7 +342,8 @@
       "menu": "앙버터 쌀 호두과자, 수제 쌀 호두과자",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1254146179",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "intro"
     },
     {
       "id": "seoradang",
@@ -343,7 +360,8 @@
       "menu": "쌀 바스크치즈케이크, 쌀휘낭시에, 쌀에그타르트, 크림쌀푸딩",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1605962937",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "check"
     },
     {
       "id": "riverd",
@@ -361,7 +379,8 @@
       "menu": "쌀 르뱅쿠키, 레몬·흰임자 바스크치즈케이크, 쌀 휘낭시에(감태·카라멜헤이즐넛), 생크림 쌀스콘",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1292204484",
-      "google": "https://maps.google.com/?cid=1820680290263372577"
+      "google": "https://maps.google.com/?cid=1820680290263372577",
+      "gfMenuCount": 2
     },
     {
       "id": "fourfouet",
@@ -379,7 +398,8 @@
       "menu": "바스크치즈 홀케이크, 생초코모찌, 고구마·인절미 수건케이크, 생과일 홀케이크",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=12101682184367041403"
+      "google": "https://maps.google.com/?cid=12101682184367041403",
+      "gfMenuCount": 3
     },
     {
       "id": "inlike",
@@ -396,7 +416,8 @@
       "menu": "쑥 케이크, 인절미 케이크, 흑임자·고구마·당근 케이크, 쑥·레몬 타르트, 인절미 쑥 라떼",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=13263192723934272329"
+      "google": "https://maps.google.com/?cid=13263192723934272329",
+      "gfMemoTier": "intro"
     },
     {
       "id": "mimioven",
@@ -413,7 +434,8 @@
       "menu": "쌀 스콘, 쌀 에그타르트, 쌀 휘낭시에, 쌀 빅토리아 생과일 케이크, 두바이 쫀득쿠키, 버터떡",
       "naver": "https://naver.me/5YFqtNlp",
       "kakao": "http://place.map.kakao.com/196722927",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "intro"
     },
     {
       "id": "darlinghurst",
@@ -431,7 +453,8 @@
       "menu": "레몬드림, 아몬드 로쉐, 딸기머랭롤, 군고구마 브륄레 바스크치즈케이크, 레밍턴, 초코카라멜 케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1711938075",
-      "google": "https://maps.google.com/?cid=14719974817085065832"
+      "google": "https://maps.google.com/?cid=14719974817085065832",
+      "gfMenuCount": 2
     },
     {
       "id": "rosebakery",
@@ -449,7 +472,8 @@
       "menu": "현미·무화과·고구마 쌀베이글, 순우리쌀식빵, 쌀소금빵, 딸기 쌀케이크·쌀롤케이크, 쌀쿠키·휘낭시에",
       "naver": "",
       "kakao": "http://place.map.kakao.com/537323529",
-      "google": ""
+      "google": "",
+      "gfMenuCount": 3
     },
     {
       "id": "toimoi",
@@ -466,7 +490,8 @@
       "menu": "쌀 휘낭시에(4종), 샌드 휘낭시에, 구움찰떡, 쌀 에그타르트, GF 바스크치즈케이크, 주문제작 쌀케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/822077689",
-      "google": "https://maps.google.com/?cid=8851595329518169469"
+      "google": "https://maps.google.com/?cid=8851595329518169469",
+      "gfMemoTier": "intro"
     },
     {
       "id": "wonderchips",
@@ -483,7 +508,8 @@
       "menu": "무화과 솔티카라멜 쿠키, 블루베리 크림치즈 쿠키, 딥다크 초코칩 쿠키, 비건·GF 휘낭시에, 현미 갸또 브라우니",
       "naver": "",
       "kakao": "http://place.map.kakao.com/211927645",
-      "google": "https://maps.google.com/?cid=12189010407302344592"
+      "google": "https://maps.google.com/?cid=12189010407302344592",
+      "gfMemoTier": "intro"
     },
     {
       "id": "merrymay",
@@ -501,7 +527,8 @@
       "menu": "GF 바스크치즈케이크, GF 진한 브라우니, GF 머랭롤(샤인머스캣), 시그니처 스콘, 버터떡",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1428789023",
-      "google": "https://maps.google.com/?cid=10478603099095258076"
+      "google": "https://maps.google.com/?cid=10478603099095258076",
+      "gfMenuCount": 3
     },
     {
       "id": "danmi",
@@ -518,7 +545,8 @@
       "menu": "누네띠네 피낭시에, 에멘탈 치즈 휘낭시에, 쌀 소금빵, 쌀 구움과자",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=16444970905032031062"
+      "google": "https://maps.google.com/?cid=16444970905032031062",
+      "gfMemoTier": "intro"
     },
     {
       "id": "tadami",
@@ -535,7 +563,8 @@
       "menu": "시즌 쌀케이크(米), 쌀 마들렌(인절미·초코·얼그레이·플레인·시나몬츄러스), 로얄밀크티딸기케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/391590958",
-      "google": "https://maps.google.com/?cid=9390143909879794728"
+      "google": "https://maps.google.com/?cid=9390143909879794728",
+      "gfMemoTier": "intro"
     },
     {
       "id": "cafebokku",
@@ -570,7 +599,8 @@
       "menu": "쌀 쁘띠케이크(바스크치즈·말차·딸기), 쌀 휘낭시에, 레몬 마들렌",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=13032118709113132762"
+      "google": "https://maps.google.com/?cid=13032118709113132762",
+      "gfMemoTier": "partial"
     },
     {
       "id": "gladbakeshop",
@@ -587,7 +617,8 @@
       "menu": "제철과일 쌀케이크, 단호박·밤 바스크치즈, 마틸다 초코 쌀케이크",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=1874084494045932899"
+      "google": "https://maps.google.com/?cid=1874084494045932899",
+      "gfMemoTier": "partial"
     },
     {
       "id": "jigubon",
@@ -604,7 +635,8 @@
       "menu": "비건 쌀 마들렌, 두부로 만든 쌀베이글, 비건 까눌레, 마론 쌀케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/955789312",
-      "google": "https://maps.google.com/?cid=12921819410804314892"
+      "google": "https://maps.google.com/?cid=12921819410804314892",
+      "gfMemoTier": "intro"
     },
     {
       "id": "ssalbueok",
@@ -664,7 +696,8 @@
       "kakao": "http://place.map.kakao.com/532836282",
       "google": "",
       "evidence_url": "https://www.daangn.com/kr/local-profile/%EC%B9%B4%ED%8E%90-%EB%8F%99%EC%B6%98-ragi58iwprnh/",
-      "note": "카카오 등록·주소 일치(연수꿈담도서관 2층). Google 지도에는 별도 등록이 없어 google 링크 비움. 당근 프로필 3개월 이내 활동."
+      "note": "카카오 등록·주소 일치(연수꿈담도서관 2층). Google 지도에는 별도 등록이 없어 google 링크 비움. 당근 프로필 3개월 이내 활동.",
+      "gfMenuCount": 2
     },
     {
       "id": "cheongondam",
@@ -704,7 +737,8 @@
       "kakao": "http://place.map.kakao.com/2118404386",
       "google": "https://maps.google.com/?cid=2086204979676565243",
       "evidence_url": "https://www.diningcode.com/profile.php?rid=LJu1gpgIRJxM",
-      "note": "카카오·Google 주소 일치, Google OPERATIONAL(수 휴무). 2026-11-28 방문 후기, 네이버 예약·하이케이크 스토어 운영. 건물 지하주차 3시간 무료(2만원 이상)."
+      "note": "카카오·Google 주소 일치, Google OPERATIONAL(수 휴무). 2026-11-28 방문 후기, 네이버 예약·하이케이크 스토어 운영. 건물 지하주차 3시간 무료(2만원 이상).",
+      "gfMenuCount": 2
     },
     {
       "id": "cafeilan",
@@ -761,7 +795,8 @@
       "menu": "쌀 소금빵, 쌀 휘낭시에, 쌀 에그타르트, 쌀 마들렌",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=5606603400924302291"
+      "google": "https://maps.google.com/?cid=5606603400924302291",
+      "gfMemoTier": "check"
     },
     {
       "id": "missemrice",
@@ -778,7 +813,8 @@
       "menu": "비건 글루텐프리 쌀식빵, 쌀소금빵, 쌀카스테라, 쌀쿠키",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=7449080800752083985"
+      "google": "https://maps.google.com/?cid=7449080800752083985",
+      "gfMemoTier": "intro"
     },
     {
       "id": "yellowsummer",
@@ -795,7 +831,8 @@
       "menu": "쌀 홀케이크, 쌀 도시락·한입 케이크, 레터링 쌀케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/589368758",
-      "google": "https://maps.google.com/?cid=2320950296814083767"
+      "google": "https://maps.google.com/?cid=2320950296814083767",
+      "gfMemoTier": "intro"
     },
     {
       "id": "bakeu",
@@ -812,7 +849,8 @@
       "menu": "글루텐프리 조각 케이크 6종, 쌀케이크 홀 주문, 휘낭시에·마들렌",
       "naver": "",
       "kakao": "http://place.map.kakao.com/713707195",
-      "google": "https://maps.google.com/?cid=2776950139772533544"
+      "google": "https://maps.google.com/?cid=2776950139772533544",
+      "gfMemoTier": "intro"
     },
     {
       "id": "ssongtti",
@@ -829,7 +867,8 @@
       "menu": "쌀모닝빵, 쌀바게트, 두부 브라우니, 비건 생크림 케이크",
       "naver": "https://map.naver.com/p/entry/place/1230490134",
       "kakao": "http://place.map.kakao.com/1725292155",
-      "google": ""
+      "google": "",
+      "gfMemoTier": "check"
     },
     {
       "id": "flogeny",
@@ -869,7 +908,8 @@
       "kakao": "http://place.map.kakao.com/2004661517",
       "google": "https://maps.google.com/?cid=6407612775146657439",
       "evidence_url": "https://superchart.com/ko/stores/ricebread-man/",
-      "note": "카카오·Google OPERATIONAL. 당근 후기 100·단골 1216, 2026-10 메뉴·가격 정보 갱신. 비건 베이커리이며 글루텐프리 인증은 아님."
+      "note": "카카오·Google OPERATIONAL. 당근 후기 100·단골 1216, 2026-10 메뉴·가격 정보 갱신. 비건 베이커리이며 글루텐프리 인증은 아님.",
+      "gfMemoTier": "notgf"
     },
     {
       "id": "gampcoffee",
@@ -886,7 +926,8 @@
       "menu": "쌀케이크, 쌀쿠키, 찹쌀 브라우니, 쌀 마들렌",
       "naver": "",
       "kakao": "http://place.map.kakao.com/152657538",
-      "google": "https://maps.google.com/?cid=17953259068990959403"
+      "google": "https://maps.google.com/?cid=17953259068990959403",
+      "gfMemoTier": "check"
     },
     {
       "id": "belcake",
@@ -903,7 +944,8 @@
       "menu": "쌀 케이크 1~3호 주문, 레몬커스터드 쌀시트, 미니 케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1028081954",
-      "google": "https://maps.google.com/?cid=5507903072381656284"
+      "google": "https://maps.google.com/?cid=5507903072381656284",
+      "gfMemoTier": "check"
     },
     {
       "id": "dalgaun",
@@ -920,7 +962,8 @@
       "menu": "쌀케이크, 수제 디저트",
       "naver": "",
       "kakao": "http://place.map.kakao.com/858533053",
-      "google": "https://maps.google.com/?cid=7682070602663388043"
+      "google": "https://maps.google.com/?cid=7682070602663388043",
+      "gfMemoTier": "partial"
     },
     {
       "id": "petitnoix",
@@ -958,7 +1001,8 @@
       "menu": "쌀 에그타르트, 쑥·모카 케이크, 쌀 휘낭시에, 크럼블 푸딩",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1667652634",
-      "google": "https://maps.google.com/?cid=14251747894449706327"
+      "google": "https://maps.google.com/?cid=14251747894449706327",
+      "gfMenuCount": 2
     },
     {
       "id": "comfortlead",
@@ -975,7 +1019,8 @@
       "menu": "빅토리아 쌀케이크, 쌀 마들렌·휘낭시에·까눌레, 바나나 카라멜 쌀타르트",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1505129934",
-      "google": "https://maps.google.com/?cid=16847274321537863801"
+      "google": "https://maps.google.com/?cid=16847274321537863801",
+      "gfMemoTier": "intro"
     },
     {
       "id": "dearroz",
@@ -992,7 +1037,8 @@
       "menu": "떠먹는 치즈케이크, 쌀 휘낭시에, 쌀 케이크",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=12507060299616912649"
+      "google": "https://maps.google.com/?cid=12507060299616912649",
+      "gfMemoTier": "intro"
     },
     {
       "id": "roundi",
@@ -1009,7 +1055,8 @@
       "menu": "순백·흑임자 쌀케이크, 밤치즈케이크, 쌀쿠키, 라운디 쌀라떼",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1064646969",
-      "google": "https://maps.google.com/?cid=5052777846579312103"
+      "google": "https://maps.google.com/?cid=5052777846579312103",
+      "gfMemoTier": "intro"
     },
     {
       "id": "jeongjikhanroll",
@@ -1028,7 +1075,8 @@
       "kakao": "http://place.map.kakao.com/992997909",
       "google": "https://maps.google.com/?cid=1604672002845129995",
       "evidence_url": "https://dongnecoffeenote.com/c/85908",
-      "note": "Google OPERATIONAL. '동네 커피 노트'가 네이버 공개 후기 72건을 교차검증하며 2026년 12월 확인, 최근 후기 원문은 2025-12까지. 다이닝코드 블로그 후기 11월 9일·10월 28일. 당근 프로필 후기 10건·단골 78. 2층 매장이며 스폰지케이크는 전일·당일 예약 판매. Google에 영업시간이 없어 시간은 당근 프로필(11:00-19:00, 일 휴무) 기준."
+      "note": "Google OPERATIONAL. '동네 커피 노트'가 네이버 공개 후기 72건을 교차검증하며 2026년 12월 확인, 최근 후기 원문은 2025-12까지. 다이닝코드 블로그 후기 11월 9일·10월 28일. 당근 프로필 후기 10건·단골 78. 2층 매장이며 스폰지케이크는 전일·당일 예약 판매. Google에 영업시간이 없어 시간은 당근 프로필(11:00-19:00, 일 휴무) 기준.",
+      "gfMemoTier": "intro"
     },
     {
       "id": "matricake",
@@ -1047,7 +1095,8 @@
       "kakao": "http://place.map.kakao.com/1561028019",
       "google": "https://maps.google.com/?cid=9301997445606045920",
       "evidence_url": "https://hongsi.io/place/p/c44ce528-0d51-4d24-9379-0a873dd5f3e3",
-      "note": "Google OPERATIONAL(매일 11:00-20:00). 홍시에 2026-05-22(칠순잔치 픽업), 2026-02-21, 2026-01-18 블로그 후기 수록, 다이닝코드 블로그 후기 11월 25일·4월 12일. 케이크픽 최근 작업 2026년 5월. 2026-05 후기 기준 '매일 11:00-20:00, 예약제 진행'. 주차는 건물 뒤편."
+      "note": "Google OPERATIONAL(매일 11:00-20:00). 홍시에 2026-05-22(칠순잔치 픽업), 2026-02-21, 2026-01-18 블로그 후기 수록, 다이닝코드 블로그 후기 11월 25일·4월 12일. 케이크픽 최근 작업 2026년 5월. 2026-05 후기 기준 '매일 11:00-20:00, 예약제 진행'. 주차는 건물 뒤편.",
+      "gfMemoTier": "check"
     },
     {
       "id": "miroir",
@@ -1104,7 +1153,8 @@
       "menu": "딸기 생크림 쌀케이크, 흑임자 바스크치즈, 쌀스콘, 생초코 모찌",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=10926701222589634971"
+      "google": "https://maps.google.com/?cid=10926701222589634971",
+      "gfMemoTier": "intro"
     },
     {
       "id": "migwadang",
@@ -1121,7 +1171,8 @@
       "menu": "순우유·흑임자인절미 쌀케이크, 바스크치즈, 쌀 휘낭시에",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=7718474209057175035"
+      "google": "https://maps.google.com/?cid=7718474209057175035",
+      "gfMemoTier": "intro"
     },
     {
       "id": "ahev",
@@ -1138,7 +1189,8 @@
       "menu": "딸기·생과일 쌀케이크, 홀케이크 주문(3일 전 예약)",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1437509804",
-      "google": "https://maps.google.com/?cid=8710542941609920965"
+      "google": "https://maps.google.com/?cid=8710542941609920965",
+      "gfMemoTier": "partial"
     },
     {
       "id": "cocoronine",
@@ -1155,7 +1207,8 @@
       "menu": "황치즈 쌀 시루케이크, 치즈케이크 테린느, 쌀 롤케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/161552912",
-      "google": "https://maps.google.com/?cid=6527311009099968941"
+      "google": "https://maps.google.com/?cid=6527311009099968941",
+      "gfMemoTier": "intro"
     },
     {
       "id": "anmingwan",
@@ -1234,7 +1287,8 @@
       "kakao": "http://place.map.kakao.com/1686618096",
       "google": "",
       "evidence_url": "https://lettercake.kr/%EC%A0%84%EB%82%A8%EA%B4%91%EC%A3%BC/%EC%97%AC%EC%88%98%EC%8B%9C/%EC%8C%80%EC%96%B8%EB%8B%88%EA%B3%BC%EC%9E%90%EC%A0%90-1673470493",
-      "note": "카카오 등록·주소 일치. '오늘의 영업지도'가 인허가 데이터 기준 '영업 중'(개업 2023-01-19, 2026-12 현재 영업)으로 표시하고, 네이버 플레이스 가게 소개글 확인 2026-10-15, 네이버 방문자 리뷰 49개. Google 지도에는 이 상호가 없어 google 링크는 비움. 매장이 상가 2층 2106호로 예약·픽업 중심이라 '지도에서 찾아 바로 들어가는 카페'로는 부적합 — 카드 note에 예약 필요 표기 권장. 영업시간은 레터링케이크(목 영업·토일 휴무)와 홍시(목 휴무·토 10:00-16:00)가 서로 달라 미확정."
+      "note": "카카오 등록·주소 일치. '오늘의 영업지도'가 인허가 데이터 기준 '영업 중'(개업 2023-01-19, 2026-12 현재 영업)으로 표시하고, 네이버 플레이스 가게 소개글 확인 2026-10-15, 네이버 방문자 리뷰 49개. Google 지도에는 이 상호가 없어 google 링크는 비움. 매장이 상가 2층 2106호로 예약·픽업 중심이라 '지도에서 찾아 바로 들어가는 카페'로는 부적합 — 카드 note에 예약 필요 표기 권장. 영업시간은 레터링케이크(목 영업·토일 휴무)와 홍시(목 휴무·토 10:00-16:00)가 서로 달라 미확정.",
+      "gfMemoTier": "intro"
     },
     {
       "id": "punhi",
@@ -1251,7 +1305,8 @@
       "menu": "레몬 쌀케이크, 호지밤 쌀케이크, 제주말차 쌀케이크, 피낭시에",
       "naver": "",
       "kakao": "http://place.map.kakao.com/779786429",
-      "google": "https://maps.google.com/?cid=9462612459942839151"
+      "google": "https://maps.google.com/?cid=9462612459942839151",
+      "gfMemoTier": "intro"
     },
     {
       "id": "swiruhwa",
@@ -1268,7 +1323,8 @@
       "menu": "춘천 소양강 쌀케이크, 발로나 초코 쌀케이크, 쌀 티라미수, 단호박 찹쌀 타르트",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=18313028321338519555"
+      "google": "https://maps.google.com/?cid=18313028321338519555",
+      "gfMemoTier": "partial"
     },
     {
       "id": "belo",
@@ -1285,7 +1341,8 @@
       "menu": "순우유·딸기 쌀케이크, 쌀 롤케이크, 바스크치즈케이크",
       "naver": "",
       "kakao": "",
-      "google": "https://maps.google.com/?cid=12844987337167580666"
+      "google": "https://maps.google.com/?cid=12844987337167580666",
+      "gfMemoTier": "check"
     },
     {
       "id": "chaeksaek",
@@ -1302,7 +1359,8 @@
       "menu": "보늬밤·고구마·딸기 쌀케이크, 쌀 휘낭시에, 조각 모둠 케이크",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1897849539",
-      "google": "https://maps.google.com/?cid=8513261531475497192"
+      "google": "https://maps.google.com/?cid=8513261531475497192",
+      "gfMemoTier": "intro"
     },
     {
       "id": "kirara",
@@ -1319,7 +1377,8 @@
       "menu": "단호박·쑥·얼그레이 쌀갸또, 딸기 쌀케이크, 쌀 휘낭시에",
       "naver": "",
       "kakao": "http://place.map.kakao.com/1359393217",
-      "google": "https://maps.google.com/?cid=8704654018937386162"
+      "google": "https://maps.google.com/?cid=8704654018937386162",
+      "gfMemoTier": "intro"
     },
     {
       "id": "breadhip",
@@ -1338,7 +1397,8 @@
       "kakao": "http://place.map.kakao.com/1322159010",
       "google": "https://maps.google.com/?cid=14161426725591791066",
       "evidence_url": "https://www.daangn.com/kr/local-profile/bread-hip-%EB%B9%B5%EB%8C%95%EC%9D%B4-cuhb8xvkdsg8/",
-      "note": "카카오·Google OPERATIONAL. 2026-12-06 방문 블로그 후기, 당근 후기 18·단골 277·2주 이내 활동. 주차 가능."
+      "note": "카카오·Google OPERATIONAL. 2026-12-06 방문 블로그 후기, 당근 후기 18·단골 277·2주 이내 활동. 주차 가능.",
+      "gfMemoTier": "partial"
     },
     {
       "id": "jejussalbang",

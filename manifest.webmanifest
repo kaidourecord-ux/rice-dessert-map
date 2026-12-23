@@ -1,0 +1,11 @@
+{
+  "name": "전국 쌀디저트 지도",
+  "short_name": "쌀디저트 지도",
+  "description": "전국 쌀디저트 가게를 메뉴·지역·글루텐프리 기준으로 한눈에 찾는 지도",
+  "lang": "ko",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#faf6f0",
+  "theme_color": "#77202e"
+}
