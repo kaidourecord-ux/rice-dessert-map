@@ -43,7 +43,9 @@
   --bm-line:color-mix(in srgb,var(--stage) 44%,var(--surface));
   --bm-ink:var(--stage);
   --open-dot:#6f8c7d; --open-ink:#4c6b5c;
+  --before-dot:#c89236; --before-ink:#8d6118;
   --closed-dot:#b5aa9d; --closed-ink:#877a6d;
+  --holiday-dot:#c28783; --holiday-ink:#8f5855;
   --serif:"Noto Serif KR","Apple SD Gothic Neo",serif;
   --hero-serif:"KookminSunggokSerif","Noto Serif KR","Apple SD Gothic Neo",serif;
   --editorial:"Instrument Serif",Georgia,serif;
@@ -76,7 +78,9 @@
     --bm-line:color-mix(in srgb,var(--stage) 62%,transparent);
     --bm-ink:var(--stage-accent);
     --open-dot:#7fa893; --open-ink:#9ec2af;
+    --before-dot:#deb05b; --before-ink:#e6c077;
     --closed-dot:#6d645b; --closed-ink:#9a8e80;
+    --holiday-dot:#c48e8a; --holiday-ink:#d1a19d;
   }
 }
 *{box-sizing:border-box}
@@ -553,8 +557,12 @@ a{color:var(--accent);transition:color var(--dur-hover) var(--ease-swap),backgro
 }
 .card.selected .biz-status.is-open{color:#d7f3b6}
 .card.selected .biz-status.is-open .biz-dot{background:#a8e070}
+.card.selected .biz-status.is-before{color:#fde1a2}
+.card.selected .biz-status.is-before .biz-dot{background:#f5c563}
 .card.selected .biz-status.is-closed{color:rgba(255,248,236,.68)}
 .card.selected .biz-status.is-closed .biz-dot{background:rgba(255,248,236,.44)}
+.card.selected .biz-status.is-holiday{color:rgba(255,214,210,.82)}
+.card.selected .biz-status.is-holiday .biz-dot{background:rgba(255,190,185,.66)}
 .card h3{margin:0;font-size:15.5px;font-weight:800;line-height:1.28;letter-spacing:-.022em}
 .card .loc{font-size:11.5px;color:#685948;font-weight:600;letter-spacing:-.01em}
 .card .menu{font-size:12.5px;line-height:1.5;color:#2c2118;opacity:.92;
@@ -588,8 +596,12 @@ a{color:var(--accent);transition:color var(--dur-hover) var(--ease-swap),backgro
 .biz-status .biz-dot{width:7px;height:7px;border-radius:50%;flex:0 0 auto}
 .biz-status.is-open{color:var(--open-ink)}
 .biz-status.is-open .biz-dot{background:var(--open-dot)}
+.biz-status.is-before{color:var(--before-ink)}
+.biz-status.is-before .biz-dot{background:var(--before-dot)}
 .biz-status.is-closed{color:var(--closed-ink)}
 .biz-status.is-closed .biz-dot{background:var(--closed-dot)}
+.biz-status.is-holiday{color:var(--holiday-ink)}
+.biz-status.is-holiday .biz-dot{background:var(--holiday-dot)}
 .dlg-hours-row{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px}
 .empty{background:rgba(255,252,246,.9);border:1px dashed rgba(118,86,48,.32);border-radius:16px;padding:38px 20px;text-align:center;color:#241b14}
 .empty p{margin:0 0 6px;font-size:15px;font-weight:700}
@@ -1918,10 +1930,9 @@ function getBusinessStatus(hoursStr, nowDate){
   const kst = getKstParts(nowDate);
   if(kst.dow == null) return null;
   if(uncertainDays.has(kst.dow)) return null;
-  if(lastWeekClosedDays.has(kst.dow) && kst.isLastWeekOfMonth) return { open: false, label: "영업종료" };
-  if(closedDays.has(kst.dow)) return { open: false, label: "영업종료" };
 
-  const ranges = daySchedules[kst.dow];
+  const isTodayHoliday = (lastWeekClosedDays.has(kst.dow) && kst.isLastWeekOfMonth) || closedDays.has(kst.dow);
+  const ranges = isTodayHoliday ? [] : daySchedules[kst.dow];
   const prevDow = (kst.dow + 6) % 7;
   const prevRanges = (!uncertainDays.has(prevDow) && !closedDays.has(prevDow)) ? daySchedules[prevDow] : [];
 
@@ -1939,12 +1950,22 @@ function getBusinessStatus(hoursStr, nowDate){
       if(r.end < r.start && kst.nowMin < r.end){ isOpen = true; break; }
     }
   }
-  return { open: isOpen, label: isOpen ? "영업중" : "영업종료" };
+  if(isOpen) return { open: true, state: "open", label: "영업중" };
+  /* 00:00~04:59 KST: 새벽 5시 전에는 모두 영업종료로 표기 (24시간 매장 제외) */
+  if(kst.nowMin < 300) return { open: false, state: "closed", label: "영업종료" };
+  /* 05:00 이후: 휴무일/시간 없음 -> 오늘 휴무, 오픈 전 -> 영업 전, 마감 후 -> 영업종료 */
+  if(isTodayHoliday || ranges.length === 0){
+    return { open: false, state: "holiday", label: "오늘 휴무" };
+  }
+  if(ranges.some(r => kst.nowMin < r.start)){
+    return { open: false, state: "before", label: "영업 전" };
+  }
+  return { open: false, state: "closed", label: "영업종료" };
 }
 function businessStatusHtml(p){
   const st = getBusinessStatus(p && p.hours);
   if(!st) return "";
-  const cls = st.open ? "is-open" : "is-closed";
+  const cls = "is-" + (st.state || (st.open ? "open" : "closed"));
   const tip = "한국 시간 기준 안내 · 실제 영업 여부는 방문 전 가게에 확인해 주세요.";
   return '<span class="biz-status '+cls+'" data-biz-id="'+esc(p.id)+'" title="'+esc(tip)+'">' +
     '<span class="biz-dot" aria-hidden="true"></span>'+st.label+'</span>';
@@ -1956,8 +1977,11 @@ function refreshBusinessStatuses(){
     if(!p) return;
     const st = getBusinessStatus(p.hours);
     if(!st){ el.remove(); return; }
-    el.classList.toggle("is-open", st.open);
-    el.classList.toggle("is-closed", !st.open);
+    const s = st.state || (st.open ? "open" : "closed");
+    el.classList.toggle("is-open", s === "open");
+    el.classList.toggle("is-before", s === "before");
+    el.classList.toggle("is-closed", s === "closed");
+    el.classList.toggle("is-holiday", s === "holiday");
     const dot = el.querySelector(".biz-dot");
     el.innerHTML = (dot ? dot.outerHTML : '<span class="biz-dot" aria-hidden="true"></span>') + st.label;
   });
