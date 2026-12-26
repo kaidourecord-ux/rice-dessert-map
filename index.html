@@ -12,14 +12,14 @@
 <meta property="og:title" content="전국 쌀디저트 지도">
 <meta property="og:description" content="전국 쌀디저트 가게를 메뉴·지역·글루텐프리 기준으로 한눈에 찾는 지도. 함께 제보하며 업데이트해요.">
 <meta property="og:url" content="https://kaidourecord-ux.github.io/rice-dessert-map/">
-<meta property="og:image" content="https://kaidourecord-ux.github.io/rice-dessert-map/images/og-image.png">
+<meta property="og:image" content="https://kaidourecord-ux.github.io/rice-dessert-map/images/og-image.png?v=77">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="전국 쌀디저트 지도 — 메뉴·지역·글루텐프리 기준으로 찾는 전국 쌀디저트 가게">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="전국 쌀디저트 지도">
 <meta name="twitter:description" content="전국 쌀디저트 가게를 메뉴·지역·글루텐프리 기준으로 한눈에 찾는 지도. 함께 제보하며 업데이트해요.">
-<meta name="twitter:image" content="https://kaidourecord-ux.github.io/rice-dessert-map/images/og-image.png">
+<meta name="twitter:image" content="https://kaidourecord-ux.github.io/rice-dessert-map/images/og-image.png?v=77">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" type="image/png" href="./favicon.png?v=20261224">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png?v=20261224">
@@ -178,10 +178,40 @@ a{color:var(--accent);transition:color var(--dur-hover) var(--ease-swap),backgro
   font-size:13px;font-weight:600;letter-spacing:.02em;color:rgba(255,248,236,.82)}
 .stage-count b{font-family:var(--editorial);font-style:italic;font-weight:400;
   color:var(--stage-accent);font-size:clamp(34px,3.6vw,48px);line-height:.9;letter-spacing:-.01em}
-.stage-art{position:relative;display:flex;align-items:center;justify-content:center;min-height:440px;
+.stage-art{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;min-height:440px;
   touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
 .stage-art.dragging{cursor:grabbing}
 .stage-art:focus-visible{outline:2.5px solid rgba(255,248,236,.85);outline-offset:4px;border-radius:24px}
+.hero-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:3;
+  width:42px;height:42px;min-height:42px;border-radius:50%;
+  display:flex;align-items:center;justify-content:center;color:rgba(255,248,236,.92);
+  background:rgba(16,10,8,.22);border:1px solid rgba(255,248,236,.24);
+  backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);
+  box-shadow:inset 0 1px 0 rgba(255,248,236,.16),0 8px 20px rgba(0,0,0,.18);
+  transition:background var(--dur-hover) var(--ease-swap),border-color var(--dur-hover) var(--ease-swap),
+    color var(--dur-hover) var(--ease-swap),transform var(--dur-hover) var(--ease-pop)}
+.hero-prev{left:4px}
+.hero-next{right:4px}
+.hero-arrow svg{width:18px;height:18px;pointer-events:none}
+@media (hover:hover){
+  .hero-arrow:hover{background:rgba(255,248,236,.2);border-color:rgba(255,248,236,.52);color:#fff}
+}
+.hero-arrow:active{transform:translateY(-50%) scale(.92)}
+.stage-swipe-hint{position:relative;z-index:2;display:inline-flex;align-items:center;gap:7px;
+  padding:5px 13px;border-radius:var(--r-pill);background:rgba(16,10,8,.22);
+  border:1px solid rgba(255,248,236,.18);color:rgba(255,248,236,.86);
+  font-size:11.5px;font-weight:600;letter-spacing:.01em;
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);pointer-events:none;
+  transition:opacity 320ms var(--ease-swap),transform 320ms var(--ease-out)}
+.stage-swipe-hint.is-hidden{opacity:0;transform:translateY(4px)}
+.stage-swipe-hint .sh-arr{display:inline-block;opacity:.92}
+.stage-swipe-hint .sh-l{animation:shNudgeL 2.2s ease-in-out infinite}
+.stage-swipe-hint .sh-r{animation:shNudgeR 2.2s ease-in-out infinite}
+@keyframes shNudgeL{0%,100%{transform:translateX(0)}50%{transform:translateX(-3px)}}
+@keyframes shNudgeR{0%,100%{transform:translateX(0)}50%{transform:translateX(3px)}}
+@media (prefers-reduced-motion:reduce){
+  .stage-swipe-hint .sh-l,.stage-swipe-hint .sh-r{animation:none}
+}
 .art-slot{width:min(585px,96%);aspect-ratio:1;border:1.5px dashed rgba(255,248,236,.36);border-radius:50%;
   display:flex;align-items:center;justify-content:center;position:relative;z-index:1;
   transition:transform .38s var(--ease-out);
@@ -1167,7 +1197,12 @@ dialog::backdrop{background:rgba(20,13,8,.58);backdrop-filter:blur(6px);-webkit-
   .gf-compare{grid-template-columns:1fr;gap:8px}
   .gf-compare .gf-neq-mark{justify-self:center;width:34px;height:34px;font-size:15px;margin:-2px 0}
   .gf-compare .gf-card{padding:13px 14px}
-  .stage-art{min-height:0}
+  .stage-art{min-height:0;gap:8px}
+  .hero-arrow{width:36px;height:36px;min-height:36px;top:46%}
+  .hero-prev{left:0}
+  .hero-next{right:0}
+  .hero-arrow svg{width:16px;height:16px}
+  .stage-swipe-hint{font-size:11px;padding:4px 11px}
   .art-slot{width:min(366px,96vw)}
   .stage-art .art-slot img.nukki-img{transform:scale(1.08)}
   .panel ul{grid-template-columns:1fr}
@@ -1272,9 +1307,20 @@ dialog::backdrop{background:rgba(20,13,8,.58);backdrop-filter:blur(6px);-webkit-
       <span class="float-dot" style="width:12px;height:12px;right:18%;bottom:6%;--dot-o:.3;--dot-d:6.4s;--dot-x:6px;--dot-y:-11px;animation-delay:-.9s" aria-hidden="true"></span>
       <span class="float-dot" style="width:16px;height:16px;right:5%;bottom:18%;--dot-o:.25;--dot-d:7.4s;--dot-x:-6px;--dot-y:-12px;animation-delay:-5.1s" aria-hidden="true"></span>
       <span class="float-dot" style="width:9px;height:9px;left:46%;top:2%;--dot-o:.26;--dot-d:6.1s;--dot-x:5px;--dot-y:-8px;animation-delay:-2.8s" aria-hidden="true"></span>
+      <button type="button" class="hero-arrow hero-prev" id="heroPrev" aria-label="이전 디저트 사진 보기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m14.5 5-7 7 7 7"/></svg>
+      </button>
       <div class="art-slot" id="artSlot">
         <span id="stageArt"></span>
         <span class="art-badge">이미지 예시 · 누끼 사진 자리</span>
+      </div>
+      <button type="button" class="hero-arrow hero-next" id="heroNext" aria-label="다음 디저트 사진 보기">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9.5 5 7 7-7 7"/></svg>
+      </button>
+      <div class="stage-swipe-hint" id="stageSwipeHint" aria-hidden="true">
+        <span class="sh-arr sh-l">←</span>
+        <span>좌우로 넘겨 메뉴 보기</span>
+        <span class="sh-arr sh-r">→</span>
       </div>
       <span class="visually-hidden" id="menuLive" aria-live="polite"></span>
     </div>
@@ -2234,7 +2280,7 @@ function thumbVisualHtml(m){
   return ART[m ? m.art : "cake"];
 }
 let setPowderTheme = ()=>{};
-function renderStage(){
+function renderStage(isAuto){
   const m = state.menu;
   const stage = $("stage");
   const theme = m ? m.theme : "#77202e";
@@ -2293,8 +2339,10 @@ function renderStage(){
   };
   const wmEl = $("stageWm");
   if(wmEl) wmEl.textContent = m ? (wmMap[m.id] || "Rice Dessert") : "Rice Dessert";
-  $("menuLive").textContent = (m ? m.name : "전체 쌀디저트") + ", " +
-    (slideIndex + 1) + "번째 / 전체 " + (MENUS.length + 1) + "개";
+  if(!isAuto){
+    $("menuLive").textContent = (m ? m.name : "전체 쌀디저트") + ", " +
+      (slideIndex + 1) + "번째 / 전체 " + (MENUS.length + 1) + "개";
+  }
   $("panelTitle").textContent = m ? m.name+" 파는 가게" : "먼저 둘러보기";
   $("panelSub").textContent = "날짜마다 다른 가게가 돌아가며 보여요.";
   const top = dailyPanel(list);
@@ -2421,13 +2469,14 @@ function renderThumbs(){
     row.addEventListener("click", e=>{
       if(thumbSwipeSuppressed) return;
       const btn = e.target.closest(".thumb"); if(!btn) return;
+      stopHeroAuto(true);
       if(thumbDomIdx < N || thumbDomIdx >= 2 * N){
         normalizeThumbTrack(thumbSlideIndex(state.menu));
       }
       const clickedDomIdx = Number(btn.dataset.domIdx);
       const id = btn.dataset.menu;
       const next = id ? MENUS.find(m=>m.id===id) : null;
-      if(state.menu && next && state.menu.id === next.id){
+      if(state.menu && next && state.menu.id === next.id && state.menus.includes(next.id)){
         state.menu = null;
         state.menus = [];
         pendingThumbTarget = null;
@@ -2491,7 +2540,56 @@ function renderThumbs(){
 }
 
 /* ---------- 누끼 자리 + 하단 목록 회전목마 ---------- */
+let heroAutoTimer = null;
+let heroAutoDismissed = false;
+let heroAutoHover = false;
+let heroInView = true;
+const HERO_AUTO_FIRST_MS = 2600;
+const HERO_AUTO_INTERVAL_MS = 3200;
+
+function canRunHeroAuto(){
+  if(heroAutoDismissed || heroAutoHover || !heroInView || !PLACES.length) return false;
+  if(state.menus.length > 0 || (state.q || "").trim() || state.savedOnly) return false;
+  if(document.visibilityState !== "visible") return false;
+  if(document.querySelector("dialog[open]")) return false;
+  if(window.matchMedia("(prefers-reduced-motion: reduce)").matches) return false;
+  return true;
+}
+function stopHeroAuto(permanent){
+  clearTimeout(heroAutoTimer);
+  heroAutoTimer = null;
+  if(permanent){
+    heroAutoDismissed = true;
+    const hint = $("stageSwipeHint");
+    if(hint) hint.classList.add("is-hidden");
+  }
+}
+function autoStepHero(){
+  const N = MENUS.length + 1;
+  if(thumbDomIdx < N || thumbDomIdx >= 2 * N){
+    normalizeThumbTrack(thumbSlideIndex(state.menu));
+  }
+  const cur = thumbSlideIndex(state.menu);
+  const next = (cur + 1) % N;
+  state.menu = next === 0 ? null : MENUS[next - 1];
+  pendingThumbTarget = thumbDomIdx + 1;
+  artDir = 1;
+  renderStage(true);
+}
+function scheduleHeroAuto(delayMs){
+  clearTimeout(heroAutoTimer);
+  heroAutoTimer = null;
+  if(!canRunHeroAuto()) return;
+  heroAutoTimer = setTimeout(()=>{
+    heroAutoTimer = null;
+    if(!canRunHeroAuto()) return;
+    autoStepHero();
+    scheduleHeroAuto(HERO_AUTO_INTERVAL_MS);
+  }, delayMs);
+}
+
 function stepMenu(dir){
+  stopHeroAuto(true);
   const N = MENUS.length + 1;
   if(thumbDomIdx < N || thumbDomIdx >= 2 * N){
     normalizeThumbTrack(thumbSlideIndex(state.menu));
@@ -2509,12 +2607,36 @@ function stepMenu(dir){
   const wrap = $("stageArtWrap"), slot = $("artSlot");
   $("menuPrev").addEventListener("click", ()=>stepMenu(-1));
   $("menuNext").addEventListener("click", ()=>stepMenu(1));
+  const heroPrev = $("heroPrev"), heroNext = $("heroNext");
+  if(heroPrev) heroPrev.addEventListener("click", ()=>stepMenu(-1));
+  if(heroNext) heroNext.addEventListener("click", ()=>stepMenu(1));
+  const thumbsShell = document.querySelector(".thumbs-shell");
+  [wrap, thumbsShell].forEach(el=>{
+    if(!el) return;
+    el.addEventListener("mouseenter", ()=>{ heroAutoHover = true; stopHeroAuto(false); });
+    el.addEventListener("mouseleave", ()=>{ heroAutoHover = false; scheduleHeroAuto(HERO_AUTO_INTERVAL_MS); });
+  });
+  const stageEl = $("stage");
+  if(stageEl && "IntersectionObserver" in window){
+    const io = new IntersectionObserver(entries=>{
+      const entry = entries[0];
+      heroInView = Boolean(entry && entry.isIntersecting);
+      if(heroInView) scheduleHeroAuto(HERO_AUTO_INTERVAL_MS);
+      else stopHeroAuto(false);
+    }, { threshold: 0.25 });
+    io.observe(stageEl);
+  }
+  document.addEventListener("visibilitychange", ()=>{
+    if(document.visibilityState === "visible") scheduleHeroAuto(HERO_AUTO_INTERVAL_MS);
+    else stopHeroAuto(false);
+  });
   wrap.addEventListener("keydown", e=>{
     if(e.key === "ArrowLeft"){ e.preventDefault(); stepMenu(-1); }
     else if(e.key === "ArrowRight"){ e.preventDefault(); stepMenu(1); }
   });
   let drag = null;
   wrap.addEventListener("pointerdown", e=>{
+    if(e.target.closest(".hero-arrow")) return;
     if(e.pointerType === "mouse" && e.button !== 0) return;
     drag = {id:e.pointerId, x0:e.clientX, y0:e.clientY,
             x:e.clientX, t:performance.now(), vx:0, active:false};
@@ -2659,6 +2781,7 @@ function renderControls(){
       ).join("");
     menuRow.querySelectorAll("[data-adv-menu]").forEach(btn=>{
       btn.addEventListener("click", ()=>{
+        stopHeroAuto(true);
         const id = btn.dataset.advMenu;
         if(!id){
           state.menus = [];
@@ -3967,6 +4090,7 @@ async function bootstrap(){
     preloadMenuImages();
     renderThumbs();
     renderAll();
+    scheduleHeroAuto(HERO_AUTO_FIRST_MS);
   }catch(err){
     $("emptyState").hidden = false;
     $("emptyTitle").textContent = "가게 데이터를 불러오지 못했어요.";
