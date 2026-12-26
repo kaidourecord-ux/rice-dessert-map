@@ -459,6 +459,24 @@ a{color:var(--accent);transition:color var(--dur-hover) var(--ease-swap),backgro
 .search-box input::placeholder{color:#6a5948}
 .search-box input:focus{outline:none}
 .search-box:focus-within{background:rgba(255,253,248,.78);border-color:var(--stage);box-shadow:0 0 0 3px color-mix(in srgb,var(--stage) 15%,transparent)}
+.search-submit{flex:0 0 auto;border:0;background:none;padding:0;min-height:0;color:#524232;
+  display:inline-flex;align-items:center;justify-content:center;cursor:pointer}
+.search-go{flex:0 0 auto;border:0;border-radius:var(--r-pill);background:var(--stage);color:#fff8ec;
+  font:inherit;font-size:12px;font-weight:700;padding:6px 12px;min-height:32px;line-height:1;
+  white-space:nowrap;cursor:pointer}
+.search-go[hidden]{display:none}
+.search-status{display:flex;align-items:center;justify-content:space-between;gap:10px;
+  max-width:clamp(360px,34vw,438px);margin:0 0 10px 10px;padding:9px 14px;border-radius:14px;
+  background:rgba(252,246,234,.9);border:1px solid rgba(108,76,40,.26);color:#241b14;
+  font-size:12.5px;font-weight:600;pointer-events:auto;box-shadow:0 6px 18px rgba(48,28,10,.12)}
+.search-status[hidden]{display:none}
+.search-status-text{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.search-status-text b{color:var(--stage);font-weight:800;font-variant-numeric:tabular-nums}
+.search-status-clear{flex:0 0 auto;border:1px solid rgba(108,76,40,.28);background:rgba(255,252,245,.72);
+  color:#4f4031;border-radius:var(--r-pill);padding:4px 11px;min-height:30px;font-size:11.5px;
+  font-weight:700;white-space:nowrap;cursor:pointer}
+@keyframes searchPulse{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--stage) 38%,transparent)}100%{box-shadow:0 0 0 8px transparent}}
+.search-status.is-flash{animation:searchPulse 650ms var(--ease-out)}
 .adv-toggle{flex:0 0 auto;min-height:50px;padding:0 18px;border-radius:var(--r-pill);
   border:1px solid rgba(108,76,40,.24);background:rgba(255,252,245,.48);color:#241b14;
   font-size:13px;font-weight:700;display:inline-flex;align-items:center;gap:7px;white-space:nowrap;
@@ -708,6 +726,10 @@ a{color:var(--accent);transition:color var(--dur-hover) var(--ease-swap),backgro
   .search-box{background:rgba(27,22,17,.52);border-color:rgba(243,233,220,.18);color:#f2eae0}
   .adv-toggle,.chip{background:rgba(27,22,17,.56);border-color:rgba(243,233,220,.18);color:#f2eae0}
   .search-box svg,.chip-row .row-label,.chip.chip-clear-all,.adv-match{color:#b9a994}
+  .search-submit{color:#b9a994}
+  .search-status{background:rgba(36,29,23,.88);border-color:rgba(243,233,220,.18);color:#f2eae0}
+  .search-status-text b{color:var(--stage-accent)}
+  .search-status-clear{background:rgba(255,248,236,.08);border-color:rgba(243,233,220,.22);color:#d7cbbd}
   .search-box input{color:#f2eae0}
   .search-box input::placeholder{color:#9a8c79}
   .search-box:focus-within{background:rgba(27,22,17,.84)}
@@ -1031,6 +1053,7 @@ dialog::backdrop{background:rgba(20,13,8,.58);backdrop-filter:blur(6px);-webkit-
   .explore-head .bi-more,.bi-more{color:rgba(255,248,236,.92);text-decoration-color:rgba(255,248,236,.5);text-shadow:0 1px 8px rgba(24,12,4,.62)}
   .explore-head .bi-more:hover{color:#ffdca8;text-decoration-color:#ffdca8}
   .controls{background:rgba(252,246,234,.84);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+  .search-status{max-width:none;margin:0 0 12px}
   .explore-grid{display:block;pointer-events:auto}
   .notebook-shell{width:auto;margin-left:8px;padding:5px 7px 7px 8px}
   .notebook-spine{left:-11px;width:32px;background-size:32px 24px}
@@ -1084,8 +1107,9 @@ dialog::backdrop{background:rgba(20,13,8,.58);backdrop-filter:blur(6px);-webkit-
   .dlg-action-btn{padding:6px 10px;font-size:11px;min-height:36px}
   .controls{gap:10px;margin-bottom:16px;padding:13px;border-radius:20px}
   .search-row{flex-wrap:nowrap;gap:8px}
-  .search-box{flex:1 1 auto;min-width:0;padding:0 14px;min-height:44px;border-radius:var(--r-pill)}
-  .search-box input{padding:9px 0}
+  .search-box{flex:1 1 auto;min-width:0;gap:8px;padding:0 8px 0 13px;min-height:44px;border-radius:var(--r-pill)}
+  .search-box input{padding:9px 0;font-size:16px}
+  .search-go{padding:6px 11px;min-height:30px;font-size:11.5px}
   .adv-toggle{min-height:44px;padding:0 12px;font-size:11.5px;gap:5px}
   .card{padding:14px 13px 12px;grid-template-columns:22px 1fr;gap:4px 9px}
   .card .card-actions{margin-top:8px;padding-top:10px}
@@ -1381,10 +1405,13 @@ dialog::backdrop{background:rgba(20,13,8,.58);backdrop-filter:blur(6px);-webkit-
 
     <div class="controls">
       <div class="search-row">
-        <label class="search-box">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
-          <input id="searchInput" type="search" placeholder="지역·가게·메뉴 검색" aria-label="지역·가게·메뉴 검색" autocomplete="off">
-        </label>
+        <form class="search-box" id="searchForm" role="search" action=".">
+          <button type="submit" class="search-submit" aria-label="검색">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg>
+          </button>
+          <input id="searchInput" type="search" enterkeyhint="search" placeholder="지역·가게·메뉴 검색" aria-label="지역·가게·메뉴 검색" autocomplete="off">
+          <button type="submit" class="search-go" id="searchSubmitBtn" hidden>검색</button>
+        </form>
         <button type="button" class="adv-toggle" id="advFilterToggle" aria-expanded="false" aria-controls="advFilterPanel">
           <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/></svg>
           <span>조건추가 검색</span>
@@ -1413,6 +1440,11 @@ dialog::backdrop{background:rgba(20,13,8,.58);backdrop-filter:blur(6px);-webkit-
         <button type="button" id="viewListBtn" aria-pressed="true">목록으로 보기</button>
         <button type="button" id="viewMapBtn" aria-pressed="false">지도에서 보기</button>
       </div>
+    </div>
+
+    <div class="search-status" id="searchStatus" role="status" aria-live="polite" hidden>
+      <span class="search-status-text" id="searchStatusText"></span>
+      <button type="button" class="search-status-clear" id="searchStatusClear">검색 지우기</button>
     </div>
 
     <div class="explore-grid" id="exploreGrid" data-view="list">
@@ -2685,6 +2717,7 @@ let currentList = [];
 function renderList(){
   currentList = filtered();
   updateSavedUI();
+  syncSearchUI();
   const mc = $("advMatchCount");
   if(mc) mc.innerHTML = '조건에 맞는 가게 <b>' + currentList.length + '곳</b>';
   $("emptyState").hidden = currentList.length > 0;
@@ -3819,11 +3852,89 @@ $("savedShareBtn").addEventListener("click", ()=>{
 
 /* ---------- 검색 ---------- */
 let searchTimer = null;
+function syncSearchUI(){
+  const si = $("searchInput");
+  const goBtn = $("searchSubmitBtn");
+  const statusEl = $("searchStatus");
+  const statusText = $("searchStatusText");
+  if(goBtn && si) goBtn.hidden = !si.value.trim();
+  const q = (state.q || "").trim();
+  if(!statusEl || !statusText) return;
+  if(q){
+    statusEl.hidden = false;
+    statusText.innerHTML = '‘' + esc(q) + '’ 검색 결과 <b>' + currentList.length + '곳</b>';
+  } else {
+    statusEl.hidden = true;
+    statusText.textContent = "";
+    statusEl.classList.remove("is-flash");
+  }
+}
+function scrollToSearchResults(){
+  const wrap = document.querySelector(".cards-wrap");
+  if(wrap) wrap.scrollTop = 0;
+  const isMobile = window.matchMedia("(max-width:1023px)").matches;
+  const statusEl = $("searchStatus");
+  let target = null;
+  if(statusEl && !statusEl.hidden){
+    target = statusEl;
+  } else if(isMobile && state.view === "map"){
+    target = document.querySelector(".map-wrap");
+  } else {
+    target = $("exploreGrid");
+  }
+  if(!target) return;
+  const rect = target.getBoundingClientRect();
+  const top = Math.max(0, Math.round(rect.top + window.scrollY - 12));
+  if(isMobile || rect.top < 0 || rect.top > window.innerHeight * 0.65){
+    window.scrollTo({ top, behavior: "smooth" });
+  }
+  if(statusEl && !statusEl.hidden){
+    statusEl.classList.remove("is-flash");
+    void statusEl.offsetWidth;
+    statusEl.classList.add("is-flash");
+  }
+}
+function commitSearch(){
+  clearTimeout(searchTimer);
+  const si = $("searchInput");
+  state.q = si.value;
+  state.selectedId = null;
+  const isMobile = window.matchMedia("(max-width:1023px)").matches;
+  if(state.advOpen && isMobile){
+    state.advOpen = false;
+    renderControls();
+  }
+  renderList();
+  si.blur();
+  requestAnimationFrame(()=>scrollToSearchResults());
+  if(isMobile){
+    setTimeout(scrollToSearchResults, 180);
+  }
+}
 $("searchInput").addEventListener("input", e=>{
+  const goBtn = $("searchSubmitBtn");
+  if(goBtn) goBtn.hidden = !e.target.value.trim();
   clearTimeout(searchTimer);
   searchTimer = setTimeout(()=>{
     state.q = e.target.value; state.selectedId = null; renderList();
   }, 220);
+});
+$("searchInput").addEventListener("search", ()=>{
+  if(!$("searchInput").value.trim()){
+    clearTimeout(searchTimer);
+    state.q = ""; state.selectedId = null; renderList();
+  }
+});
+$("searchForm").addEventListener("submit", e=>{
+  e.preventDefault();
+  commitSearch();
+});
+$("searchStatusClear").addEventListener("click", ()=>{
+  clearTimeout(searchTimer);
+  $("searchInput").value = "";
+  state.q = "";
+  state.selectedId = null;
+  renderList();
 });
 
 function renderAll(){
